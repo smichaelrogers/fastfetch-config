@@ -2,10 +2,6 @@
 
 my [fastfetch](https://github.com/fastfetch-cli/fastfetch) config. standard unicode chars
 
-### Ghostty
-![Fastfetch in Ghostty](media/fastfetch-ghostty.png)
-
-### Ptyxis
 ![Fastfetch in Ptyxis](media/fastfetch-ptyxis.png)
 
 ## Usage
