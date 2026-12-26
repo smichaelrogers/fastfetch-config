@@ -1,0 +1,216 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "data",
+    "source": "                         $6◇\n                  $6│     ╱\n       $6◇          │   $7╱$2██▓▒░╱\n        $6╲$1╲▒▓█▓▒░╲ $6│$7◆ ╱$2██▓▒░╱\n         $6╲$1╲▒▓█▓▒░╲$6│ $7╱$2██▓▒░╱    $6·\n          $6╲$1╲▒▓█▓▒░╲$7╱$2██▓▒░╱\n      $2◇    $6╲$1╲▒▓█▓▒$7╱$2██$7╲$3██▓▒░╲\n            $6╲$1╲▒▓█$7╱$2██▓▒$7╲$3██▓▒░╲\n             $6╲$1╲▒$7╱$2██▓▒░╱$7╲$3██▓▒░╲\n              $6╲$7╱$2██▓▒░╱$1╲ $7╲$3██▓▒░╲\n   $6◇──────────$7╱$2██▓▒░╱$1▒░╲$6─$7╲$3██▓▒░╲$6──◇\n             $7╱$2██▓▒░╱$1█▓▒░╲$4╱$7╲$3██▓▒░╲\n            $7╱$2██▓▒░╱$1▒▓█▓▒$4╱█▓$7╲$3██▓▒░╲\n           $7╱$2██▓▒░╱$6│$1╲▒▓█$4╱█▓▒░$7╲$3██▓▒░╲\n   $6·      $7╱$2██▓▒░╱ $6│╲$1╲▒$4╱█▓▒░╱ $7╲$3██▓▒░╲\n         $7╱$2██▓▒░╱  $6│ ╲$4╱█▓▒░╱   $7╲$3██▓▒░╲\n        $7╱$2██▓▒░╱   $6│ $4╱█▓▒░╱     $7╲$3██▓▒░╲\n       $7╱$2██▓▒░╱    $6│$4╱█▓▒░╱    ◇\n       $6╱          $4╱█▓▒░╱\n      $6╱           │     ◇\n     $6◇",
+    "padding": {
+      "top": 7,
+      "left": 2,
+      "right": 3
+    },
+    "color": {
+      "1": "1;34",
+      "2": "1;36",
+      "3": "1;35",
+      "4": "1;32",
+      "6": "0;90",
+      "7": "1;37"
+    }
+  },
+  "display": {
+    "brightColor": false,
+    "separator": " │ ",
+    "color": {
+      "keys": "blue",
+      "title": "bright_blue",
+      "separator": "90"
+    },
+    "bar": {
+      "border": {
+        "left": "",
+        "right": ""
+      },
+      "char": {
+        "elapsed": "▰",
+        "total": "▱"
+      },
+      "color": {
+        "elapsed": "auto",
+        "total": "90"
+      },
+      "width": 10
+    },
+    "percent": {
+      "type": [
+        "num",
+        "bar",
+        "num-color"
+      ],
+      "ndigits": 0,
+      "width": 3,
+      "color": {
+        "green": "green",
+        "yellow": "yellow",
+        "red": "red"
+      }
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "title",
+      "format": "{#90}╭─ {#1;34}◈ {#1;34}{user-name}{#90}@{#1;36}{host-name}{#}"
+    },
+    {
+      "type": "custom",
+      "format": "{#90}├─ {#1;34}▸ SYSTEM {#90}────────┬────────────────────────────────────────────"
+    },
+    {
+      "type": "os",
+      "key": "{#90}│ {#34}OS               "
+    },
+    {
+      "type": "host",
+      "key": "{#90}│ {#34}Host             "
+    },
+    {
+      "type": "kernel",
+      "key": "{#90}│ {#34}Kernel           "
+    },
+    {
+      "type": "uptime",
+      "key": "{#90}│ {#34}Uptime           "
+    },
+    {
+      "type": "packages",
+      "key": "{#90}│ {#34}Packages         "
+    },
+    {
+      "type": "shell",
+      "key": "{#90}│ {#34}Shell            "
+    },
+    {
+      "type": "terminal",
+      "key": "{#90}│ {#34}Terminal         "
+    },
+    {
+      "type": "font",
+      "key": "{#90}│ {#34}UI Font          "
+    },
+    {
+      "type": "terminalfont",
+      "key": "{#90}│ {#34}Terminal Font    "
+    },
+    {
+      "type": "de",
+      "key": "{#90}│ {#34}DE               "
+    },
+    {
+      "type": "custom",
+      "format": "{#90}├─ {#1;35}▸ HARDWARE {#90}──────┼────────────────────────────────────────────"
+    },
+    {
+      "type": "cpu",
+      "key": "{#90}│ {#35}CPU              ",
+      "temp": true,
+      "format": "{name} ({cores-logical}) @ {freq-max}{?temperature} {#90}·{#} {temperature}{?}"
+    },
+    {
+      "type": "gpu",
+      "key": "{#90}│ {#35}GPU              ",
+      "temp": true,
+      "format": "{name}{?temperature} {#90}·{#} {temperature}{?}"
+    },
+    {
+      "type": "memory",
+      "key": "{#90}│ {#35}Memory           ",
+      "format": "{percentage-bar} {percentage}  {used} {#90}/{#} {total}"
+    },
+    {
+      "type": "swap",
+      "key": "{#90}│ {#35}Swap             ",
+      "format": "{percentage-bar} {percentage}  {used} {#90}/{#} {total}"
+    },
+    {
+      "type": "custom",
+      "format": "{#90}├─ {#1;36}▸ STORAGE {#90}───────┼────────────────────────────────────────────"
+    },
+    // {
+    //   "type": "command",
+    //   "key": "{#90}│ {#1;37}Total            ",
+    //   "text": "df -B1 --output=target,used,size / /mnt/nvme1tb /mnt/hdd1tb /mnt/hdd4tb ~/nas/home-4tb ~/nas/scott-2tb ~/nas/jeff-4tb 2>/dev/null | awk 'NR>1 && !seen[$1]++ {u+=$2; t+=$3} END {if (t<=0) {print \"N/A\"; exit} p=(u/t)*100; f=int(p/10); pc=(p>=80?31:(p>=50?33:32)); b=\"\"; for(i=1;i<=10;i++) {sc=(i<=5?32:(i<=8?33:31)); b=b (i<=f?\"\\033[\"sc\"m▰\":\"\\033[90m▱\")} printf \"%s\\033[0m \\033[%dm%3.0f%%\\033[0m  %.2f TiB \\033[90m/\\033[0m %.2f TiB\", b, pc, p, u/1099511627776, t/1099511627776}'"
+    // },
+    {
+      "type": "command",
+      // "key": "{#90}│ {#1;36}▾ Local          ",
+      "key": "{#90}│ {#1;36}Local            ",
+      "text": "df -B1 --output=target,used,size / /mnt/nvme1tb /mnt/hdd1tb /mnt/hdd4tb 2>/dev/null | awk 'NR>1 && !seen[$1]++ {u+=$2; t+=$3} END {if (t<=0) {print \"N/A\"; exit} p=(u/t)*100; f=int(p/10); pc=(p>=80?31:(p>=50?33:32)); b=\"\"; for(i=1;i<=10;i++) {sc=(i<=5?32:(i<=8?33:31)); b=b (i<=f?\"\\033[\"sc\"m▰\":\"\\033[90m▱\")} printf \"%s\\033[0m \\033[%dm%3.0f%%\\033[0m  %.2f TiB \\033[90m/\\033[0m %.2f TiB\", b, pc, p, u/1099511627776, t/1099511627776}'"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  ├ {#36}nvme1tb-os    ",
+      "folders": "/",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  ├ {#36}nvme1tb-steam ",
+      "folders": "/mnt/nvme1tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  ├ {#36}hdd1tb        ",
+      "folders": "/mnt/hdd1tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  └ {#36}hdd4tb        ",
+      "folders": "/mnt/hdd4tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "command",
+      // "key": "{#90}│ {#1;32}▾ NAS            ",
+      "key": "{#90}│ {#1;36}NAS              ",
+      "text": "df -B1 --output=target,used,size ~/nas/home-4tb ~/nas/scott-2tb ~/nas/jeff-4tb 2>/dev/null | awk 'NR>1 && !seen[$1]++ {u+=$2; t+=$3} END {if (t<=0) {print \"N/A\"; exit} p=(u/t)*100; f=int(p/10); pc=(p>=80?31:(p>=50?33:32)); b=\"\"; for(i=1;i<=10;i++) {sc=(i<=5?32:(i<=8?33:31)); b=b (i<=f?\"\\033[\"sc\"m▰\":\"\\033[90m▱\")} printf \"%s\\033[0m \\033[%dm%3.0f%%\\033[0m  %.2f TiB \\033[90m/\\033[0m %.2f TiB\", b, pc, p, u/1099511627776, t/1099511627776}'"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  ├ {#32}home-4tb      ",
+      "folders": "/home/scott/nas/home-4tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  ├ {#32}scott-2tb     ",
+      "folders": "/home/scott/nas/scott-2tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "disk",
+      "key": "{#90}│  └ {#32}jeff-4tb      ",
+      "folders": "/home/scott/nas/jeff-4tb",
+      "format": "{size-percentage-bar} {size-percentage}  {size-used} {#90}/{#} {size-total}"
+    },
+    {
+      "type": "custom",
+      "format": "{#90}├─ {#1;33}▸ NETWORK {#90}───────┼────────────────────────────────────────────"
+    },
+    {
+      "type": "localip",
+      "key": "{#90}│ {#33}Local IP         ",
+      "format": "{ipv4} {#90}({ifname}){#}"
+    },
+    {
+      "type": "custom",
+      "format": "{#90}├───────────────────┴────────────────────────────────────────────"
+    },
+    {
+      "type": "custom",
+      "format": "{#90}╰─ {#30}● {#31}● {#32}● {#33}● {#34}● {#35}● {#36}● {#37}●   {#90}● {#91}● {#92}● {#93}● {#94}● {#95}● {#96}● {#97}●{#}"
+    },
+    "break"
+  ]
+}
